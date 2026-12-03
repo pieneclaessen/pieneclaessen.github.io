@@ -1643,6 +1643,10 @@ footer { padding: 36px 0; background: var(--bg); }
 
 .footer-legal { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 14px; color: var(--ink-faint); }
 
+/* klein, onopvallend link naar het portaal, naast het BTW-nummer */
+.footer-portaal { font-size: 13px; color: var(--ink-faint); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.footer-portaal:hover { color: var(--ink); }
+
 .footer-social-pill { display: flex; align-items: center; gap: 10px; margin-left: 60px; }
 /* zelfde stijl als de scanknop in de navigatie: omlijnd in petrol */
 .pill-btn {
